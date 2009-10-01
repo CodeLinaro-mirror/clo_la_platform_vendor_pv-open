@@ -1,3 +1,4 @@
+ifeq (0,1)
 ifeq ($(TARGET_ARCH),arm)
 
 LOCAL_PATH:= $(call my-dir)
@@ -46,3 +47,4 @@ OVERRIDE_BUILT_MODULE_PATH := $(TARGET_OUT_INTERMEDIATE_LIBRARIES)
 include $(BUILD_PREBUILT)
 
 endif  # TARGET_ARCH
+endif
