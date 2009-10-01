@@ -1,5 +1,4 @@
-ifeq (0,1)
-ifeq ($(TARGET_ARCH),arm)
+ifeq ($(USE_PV_WINDOWS_MEDIA),true)
 
 LOCAL_PATH:= $(call my-dir)
 
@@ -46,5 +45,4 @@ LOCAL_SRC_FILES := proprietary/$(LOCAL_MODULE)
 OVERRIDE_BUILT_MODULE_PATH := $(TARGET_OUT_INTERMEDIATE_LIBRARIES)
 include $(BUILD_PREBUILT)
 
-endif  # TARGET_ARCH
-endif
+endif  # USE_PV_WINDOWS_MEDIA
